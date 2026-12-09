@@ -396,6 +396,9 @@ button {
 
 .story.is-visible .story-header { animation-delay: .1s; }
 .story.is-visible .couple-picture { animation-delay: .2s; }
+.story.is-visible .ozzali-ship {
+  animation: float-in .7s .25s both, boat-bob 3s 1s ease-in-out infinite;
+}
 .story.is-visible .discord-profiles { animation-delay: .3s; }
 .story.is-visible .section-heading { animation-delay: .35s; }
 
@@ -492,6 +495,29 @@ button {
   font-weight: 600;
   letter-spacing: .13em;
   text-transform: uppercase;
+}
+
+.ozzali-ship {
+  width: min(100%, 340px);
+  margin: 16px auto 0;
+  filter: drop-shadow(0 8px 7px rgba(105, 68, 61, .09));
+  animation: boat-bob 3s ease-in-out infinite;
+}
+
+.ozzali-ship-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.ship-caption {
+  margin-top: -6px;
+  color: #a48d88;
+  font-family: var(--serif);
+  font-size: 12px;
+  font-style: italic;
+  text-align: center;
 }
 
 .discord-profiles {
@@ -901,6 +927,11 @@ button {
 @keyframes halo-breathe {
   0%, 100% { opacity: .66; transform: scale(.9); }
   50% { opacity: 1; transform: scale(1.13); }
+}
+
+@keyframes boat-bob {
+  0%, 100% { transform: translateY(0) rotate(-.5deg); }
+  50% { transform: translateY(-4px) rotate(.5deg); }
 }
 
 @keyframes float-drift {
